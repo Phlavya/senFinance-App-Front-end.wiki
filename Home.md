@@ -1,2 +1,2 @@
 
-![CYMERA_20220715_045323](https://user-images.githubusercontent.com/105249309/179179036-ea9a6565-d24c-4fcf-a498-bea3f8f4566f.jpg)
+![CYMERA_20220715_045323](https://user-images.githubusercontent.com/105249309/179182255-4894cfa6-d9f9-4f5f-b292-80db7b86a5d0.jpg)
